@@ -7,7 +7,7 @@
 
 
 2. **Process COL Files**  
-   Drag and drop all of your `.col` files into **COLLEditor2**, then extract each singular `.col` file into your `resources` directory.
+   Drag and drop all of your `.col` files into **COLLEditor2**, then extract each single collision file `.col` file into your `resources` directory.
 
 ![image](https://github.com/user-attachments/assets/5359b7a2-3e79-4820-8499-8578c8e87c02)
 ![image](https://github.com/user-attachments/assets/0e3e4e86-7d0c-4cf1-a80e-77c80ed4b715)
