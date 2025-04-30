@@ -2,7 +2,7 @@
 
 This guide explains how to prepare and import custom GTA maps using this tool.
 
-## 📁 1. Copy Your Game Files
+##  1. Copy Your Game Files
 
 Place your relevant game directories (e.g., `data`, `models`, etc.) inside the `in/` folder.
 
@@ -12,7 +12,7 @@ For full conversions, you may copy your entire game directory.
 
 ---
 
-## 🧹 2. Remove Default San Andreas Map References
+##  2. Remove Default San Andreas Map References
 
 Before importing, clean up unnecessary map data. Open your `gta3.dat` file and remove any `IPL` entries that load the default San Andreas map.
 
@@ -26,13 +26,13 @@ In this example, we’re removing interior references:
 
 ---
 
-## 🚀 Final Steps
+##  Final Steps
 
 1. Run the resource on your MTA:SA server.  
 2. Rename and copy the generated `out/` folder to a new resource name of your choice.  
 3. Start both **Eagle Loader** and your newly outputted resource.  
 4. Launch the server and test your map in-game.
 
-📚 For full details on using Eagle Loader, refer to the [official Eagle Loader Wiki](https://github.com/BlueEagle12/MTA-SA---Eagle-Loader/wiki).
+ For full details on using Eagle Loader, refer to the [official Eagle Loader Wiki](https://github.com/BlueEagle12/MTA-SA---Eagle-Loader/wiki).
 
 ---
