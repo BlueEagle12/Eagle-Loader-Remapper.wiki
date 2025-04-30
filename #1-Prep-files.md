@@ -1,21 +1,15 @@
-### Installation Instructions
 
-1. **Extract IMG Files**  
-   Extract all files from your `.img` containers into the `in/resources` directory.
+1. **Copy files**  
+   Transfer your data and model folders to your in/ folder.  
+   In this case copy your entire games folder over.
 
-![image](https://github.com/user-attachments/assets/84f91ce6-dc3c-4cc0-9d1c-332779b4b73c)
-
-
-2. **Process COL Files**  
-   Drag and drop all of your `.col` files into **COLLEditor2**, then extract each single collision file `.col` file into your `resources` directory.
-
-![image](https://github.com/user-attachments/assets/5359b7a2-3e79-4820-8499-8578c8e87c02)
-![image](https://github.com/user-attachments/assets/0e3e4e86-7d0c-4cf1-a80e-77c80ed4b715)
-![image](https://github.com/user-attachments/assets/259fb698-69c5-4624-b4bb-c23aba9cc2cb)
+![image](https://github.com/user-attachments/assets/446015e7-e0ed-4d02-85f2-644f266501cf)
 
 
-3. **Move Map Data**  
-   Move the `mods/data` folder (and any associated folders containing map files) into the `in/` directory.
+2. **Remove SA map references**  
+   Open your gta3.dat and remove any IPL references to the default SA map if applicable.
+   In this instance I'm removing the default interiors
 
-![image](https://github.com/user-attachments/assets/ec1d4c5f-24b2-4ed1-a047-f6416f3fef88)
-
+![image](https://github.com/user-attachments/assets/631c966f-f2e8-49cb-be09-990c5b359a24)
+![image](https://github.com/user-attachments/assets/285277c7-e3a9-4a49-a252-16ce56ea73e8)
+![image](https://github.com/user-attachments/assets/7bf62e51-f206-4ce3-a7f1-eca54eca88bc)
